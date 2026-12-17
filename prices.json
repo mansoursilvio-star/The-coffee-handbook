@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-16T17:26:10+00:00",
+  "updated": "2026-12-17T13:33:32+00:00",
   "source": "Barchart futures-prices (full curve, delayed)",
   "note": "Full futures curve per market. previousClose is the prior session settle (the pre-open number). `contracts` lists every listed month.",
   "markets": {
     "kc": {
-      "last": 271.55,
-      "previousClose": 277.2,
-      "change": -5.65,
+      "last": 278.0,
+      "previousClose": 278.7,
+      "change": -0.7,
       "contract": "Coffee Dec 26",
       "currency": "USX",
       "via": "yahoo (fallback, front-month only)",
